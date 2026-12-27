@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "38ad7bf326288e5604da5ee42903daab31dfaac6bd55b824dcdcd2a9bc4e7dc0",
-      "source": {
-        "revision": "144069da6dc12c618122121e0b298329861ce29a",
-        "path": "README.md",
-        "sha256": "6791c764a127dff94ae459a0fffd361ce3e9b0d17ce51fe2f80aaea75b9bf685",
-        "authors": [
-          "Zhining Yang"
-        ],
-        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five through seven, the conjecture in the second comment.",
-        "prior_credit": "Zhining Yang proposed the conjecture in March 2026 and corrected it in revision thirteen. The definition by luciusacarr in Open Math Agents specifies the integer pairs counted."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $n>3$ for which $a(n)$ exists, $a(n)$ is not prime.",
@@ -35,7 +23,43 @@
           "title": "Zhining Yang 关于整点数与最小系数素性的猜想",
           "value": "判断这一规律是否适用于所有确实出现且大于三的点数，包括最小系数不是平方数的情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first three counts are excluded. The coefficient one is allowed. Missing counts impose no condition and there is no height bound.",
+        "correspondence": {
+          "conclusion": "No first positive coefficient realizing an attained count greater than three is prime.",
+          "correspondence": "The existential finite set is characterized by an equivalence over both unbounded integer coordinates. The relation asserts exact cardinality, positivity and exclusion of all smaller positive coefficients. Universal quantification over pairs of counts and their least coefficients leaves unattained counts unrestricted. Nonprimality permits one.",
+          "definitions": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+          "hypotheses": "For a positive integer $k$, let\n$$P_k=\\{(x,y)\\in\\mathbb Z^2:y\\ge0,\\ y^2=x^3-kx+1\\}.$$\nCount distinct ordered pairs, including points with $y=0$. For an integer $n\\ge1$, write $a(n)$ for the least positive $k$ with exactly $n$ points in $P_k$, when such a $k$ exists.",
+          "reviewer": "site-review-6J6oOXoEv57kmn9L3WlyiM0vtIT-87UEvN2ovO21K9c",
+          "scope": "The first three counts are excluded. The coefficient one is allowed. Missing counts impose no condition and there is no height bound.",
+          "source_statement": "For every integer $n>3$ for which $a(n)$ exists, $a(n)$ is not prime."
+        },
+        "dependencies": "Integers, natural numbers, powers, primality, products, finite sets, cardinality, list indexing and order.",
+        "domains": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+        "evidence": {
+          "audit_sha256": "eef22ea51d382599b14c8077f90319410cd65d684d08ce6b8a648021042b94dc",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c2ce8f723b4694a2a4960aad1c4659b75fa1b0e2aed80a49ef496b6294f654c9"
+        },
+        "nonvacuity": "The table records a minimum of one at count six and a minimum of 74 at count seven. Both indices are above the threshold. The statement does not assume those data.",
+        "preparer": "site-publication-144069da6dc12c618122121e0b298329861ce29a",
+        "reviewer": "site-review-6J6oOXoEv57kmn9L3WlyiM0vtIT-87UEvN2ovO21K9c",
+        "source_sha256": "6791c764a127dff94ae459a0fffd361ce3e9b0d17ce51fe2f80aaea75b9bf685",
+        "target_digest": "38ad7bf326288e5604da5ee42903daab31dfaac6bd55b824dcdcd2a9bc4e7dc0"
+      },
+      "source": {
+        "authors": [
+          "Zhining Yang"
+        ],
+        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five through seven, the conjecture in the second comment.",
+        "path": "README.md",
+        "prior_credit": "Zhining Yang proposed the conjecture in March 2026 and corrected it in revision thirteen. The definition by luciusacarr in Open Math Agents specifies the integer pairs counted.",
+        "revision": "144069da6dc12c618122121e0b298329861ce29a",
+        "sha256": "6791c764a127dff94ae459a0fffd361ce3e9b0d17ce51fe2f80aaea75b9bf685"
+      },
+      "state": "ready",
+      "target_digest": "38ad7bf326288e5604da5ee42903daab31dfaac6bd55b824dcdcd2a9bc4e7dc0"
     }
   }
 }

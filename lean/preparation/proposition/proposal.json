@@ -1,0 +1,135 @@
+{
+  "clauses": [
+    {
+      "excerpt": "integer solutions",
+      "id": "pairs",
+      "lean_fragment": "∃ S : Finset (ℤ × ℤ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "exactly n integer solutions",
+      "id": "count",
+      "lean_fragment": "S.card = n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "exactly n integer solutions",
+      "id": "complete",
+      "lean_fragment": "∀ x y : ℤ, (x, y) ∈ S ↔",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "y >= 0",
+      "id": "ordinate",
+      "lean_fragment": "0 ≤ y",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "y^2 = x^3 - k*x + 1",
+      "id": "equation",
+      "lean_fragment": "y ^ 2 = x ^ 3 - (k : ℤ) * x + 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "positive integer k",
+      "id": "positive",
+      "lean_fragment": "0 < k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "has exactly n integer solutions",
+      "id": "attained",
+      "lean_fragment": "yangExactCount k n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "least positive integer k",
+      "id": "minimum",
+      "lean_fragment": "∀ j : ℕ, 0 < j → j < k → ¬ yangExactCount j n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For all n > 3",
+      "id": "threshold",
+      "lean_fragment": "∀ n k : ℕ, 3 < n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) is the least positive integer k",
+      "id": "least",
+      "lean_fragment": "yangFirstCount n k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) is not prime",
+      "id": "nonprime",
+      "lean_fragment": "¬ k.Prime",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-144069da6dc12c618122121e0b298329861ce29a",
+  "reading": {
+    "en": {
+      "contribution": "Settle the question across all attained counts above three, including coefficients which are not squares.",
+      "credit": "Zhining Yang proposed the conjecture in March 2026 and corrected it in revision thirteen. The definition by luciusacarr in Open Math Agents specifies the integer pairs counted.",
+      "motivation": "The first three entries are all prime. The sixth is one, so a claim that every later entry is composite would fail. Can another prime occur?",
+      "statement": "For every integer $n>3$ for which $a(n)$ exists, $a(n)$ is not prime.",
+      "title": "Yang’s conjecture on when the least coefficient can be prime"
+    },
+    "zh": {
+      "contribution": "判断这一规律是否适用于所有确实出现且大于三的点数，包括最小系数不是平方数的情形。",
+      "credit": "Zhining Yang 于 2026 年 3 月提出猜想，并在第十三版修正了表述。Open Math Agents 中 luciusacarr 的定义明确了计数所用的整点集合。",
+      "motivation": "前三项都是素数。第六项是一，因此不能说后面的项全是合数。那么还会出现素数吗？",
+      "statement": "对每个使 $a(n)$ 存在的整数 $n>3$，$a(n)$ 都不是素数。",
+      "title": "Zhining Yang 关于整点数与最小系数素性的猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-030328-470F-YangCubicLeastCoefficientNonprime",
+  "review_scope": {
+    "boundary_cases": "The first three counts are excluded. The coefficient one is allowed. Missing counts impose no condition and there is no height bound.",
+    "correspondence": {
+      "conclusion": "No first positive coefficient realizing an attained count greater than three is prime.",
+      "correspondence": "The existential finite set is characterized by an equivalence over both unbounded integer coordinates. The relation asserts exact cardinality, positivity and exclusion of all smaller positive coefficients. Universal quantification over pairs of counts and their least coefficients leaves unattained counts unrestricted. Nonprimality permits one.",
+      "definitions": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+      "hypotheses": "For a positive integer $k$, let\n$$P_k=\\{(x,y)\\in\\mathbb Z^2:y\\ge0,\\ y^2=x^3-kx+1\\}.$$\nCount distinct ordered pairs, including points with $y=0$. For an integer $n\\ge1$, write $a(n)$ for the least positive $k$ with exactly $n$ points in $P_k$, when such a $k$ exists.",
+      "reviewer": "site-review-6J6oOXoEv57kmn9L3WlyiM0vtIT-87UEvN2ovO21K9c",
+      "scope": "The first three counts are excluded. The coefficient one is allowed. Missing counts impose no condition and there is no height bound.",
+      "source_statement": "For every integer $n>3$ for which $a(n)$ exists, $a(n)$ is not prime."
+    },
+    "dependencies": "Integers, natural numbers, powers, primality, products, finite sets, cardinality, list indexing and order.",
+    "domains": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+    "nonvacuity": "The table records a minimum of one at count six and a minimum of 74 at count seven. Both indices are above the threshold. The statement does not assume those data.",
+    "preparer": "site-publication-144069da6dc12c618122121e0b298329861ce29a",
+    "reviewer": "site-review-6J6oOXoEv57kmn9L3WlyiM0vtIT-87UEvN2ovO21K9c",
+    "source_sha256": "6791c764a127dff94ae459a0fffd361ce3e9b0d17ce51fe2f80aaea75b9bf685",
+    "target_digest": "38ad7bf326288e5604da5ee42903daab31dfaac6bd55b824dcdcd2a9bc4e7dc0"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhining Yang"
+    ],
+    "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five through seven, the conjecture in the second comment.",
+    "path": "README.md",
+    "prior_credit": "Zhining Yang proposed the conjecture in March 2026 and corrected it in revision thirteen. The definition by luciusacarr in Open Math Agents specifies the integer pairs counted.",
+    "revision": "144069da6dc12c618122121e0b298329861ce29a",
+    "sha256": "6791c764a127dff94ae459a0fffd361ce3e9b0d17ce51fe2f80aaea75b9bf685"
+  },
+  "source_digest": "6791c764a127dff94ae459a0fffd361ce3e9b0d17ce51fe2f80aaea75b9bf685",
+  "sources": {
+    "README.md": {
+      "sha256": "6791c764a127dff94ae459a0fffd361ce3e9b0d17ce51fe2f80aaea75b9bf685"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Finset.Card\nimport Mathlib.Data.Int.Basic\nimport Mathlib.Data.Nat.Prime.Defs\n\ndef yangExactCount (k n : ℕ) : Prop :=\n  ∃ S : Finset (ℤ × ℤ), S.card = n ∧\n    ∀ x y : ℤ, (x, y) ∈ S ↔ 0 ≤ y ∧ y ^ 2 = x ^ 3 - (k : ℤ) * x + 1\n\ndef yangFirstCount (n k : ℕ) : Prop :=\n  0 < k ∧ yangExactCount k n ∧\n    ∀ j : ℕ, 0 < j → j < k → ¬ yangExactCount j n\n\ndef wishpool_target_prop : Prop :=\n  ∀ n k : ℕ, 3 < n → yangFirstCount n k → ¬ k.Prime\n",
+    "state": "preparing",
+    "target_digest": "38ad7bf326288e5604da5ee42903daab31dfaac6bd55b824dcdcd2a9bc4e7dc0"
+  },
+  "target_id": "proposition"
+}
