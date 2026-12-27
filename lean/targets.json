@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-030328-470F-YangCubicLeastCoefficientNonprime",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "38ad7bf326288e5604da5ee42903daab31dfaac6bd55b824dcdcd2a9bc4e7dc0",
+      "source": {
+        "revision": "144069da6dc12c618122121e0b298329861ce29a",
+        "path": "README.md",
+        "sha256": "6791c764a127dff94ae459a0fffd361ce3e9b0d17ce51fe2f80aaea75b9bf685",
+        "authors": [
+          "Zhining Yang"
+        ],
+        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five through seven, the conjecture in the second comment.",
+        "prior_credit": "Zhining Yang proposed the conjecture in March 2026 and corrected it in revision thirteen. The definition by luciusacarr in Open Math Agents specifies the integer pairs counted."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $n>3$ for which $a(n)$ exists, $a(n)$ is not prime.",
+          "title": "Yang’s conjecture on when the least coefficient can be prime",
+          "value": "Settle the question across all attained counts above three, including coefficients which are not squares."
+        },
+        "zh": {
+          "statement": "对每个使 $a(n)$ 存在的整数 $n>3$，$a(n)$ 都不是素数。",
+          "title": "Zhining Yang 关于整点数与最小系数素性的猜想",
+          "value": "判断这一规律是否适用于所有确实出现且大于三的点数，包括最小系数不是平方数的情形。"
+        }
+      }
+    }
+  }
 }
